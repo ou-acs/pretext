@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <chapter xml:id="ch-chapter-title" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Designing AI Agents</title>
+  <title>Primitive Data Types</title>
 
   <introduction>
-    <p> Text before the first section. </p>
+    <p> To learn about primitive data types in Java, watch the following video and take the self-assessment quizzes to reinforce your understanding. </p>
   </introduction>
 
   <!-- include sections -->
-  <xi:include href="sec-section-name.ptx" />
+  <xi:include href="sec-01-primitiveDataTypes.ptx" />
 
 </chapter>
