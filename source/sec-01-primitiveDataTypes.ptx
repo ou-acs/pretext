@@ -14,27 +14,15 @@
   <matches>
     <match>
       <premise>int</premise>
-      <response>Integral</response>
-    </match>
-    <match>
-      <premise>double</premise>
-      <response>Integral</response>
-    </match>
-    <match>
       <premise>byte</premise>
-      <response>Integral</response>
-    </match>
-    <match>
       <premise>short</premise>
+      <premise>long</premise>
       <response>Integral</response>
     </match>
     <match>
       <premise>float</premise>
+      <premise>double</premise>
       <response>Floating</response>
-    </match>
-    <match>
-      <premise>long</premise>
-      <response>Integral</response>
     </match>
     <match>
       <response>Text</response>
